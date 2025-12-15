@@ -67,7 +67,7 @@
     "react-day-picker": "^9.6.7",
     "react-dom": "^19.0.0",
     "react-error-boundary": "^6.0.0",
-    "react-hook-form": "^7.54.2",
+    "react-hook-form": "^7.68.0",
     "react-resizable-panels": "^3.0.5",
     "react-router-dom": "^7.9.3",
     "recharts": "^3.2.0",
